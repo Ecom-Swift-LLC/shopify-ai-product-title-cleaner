@@ -1,0 +1,45 @@
+{
+  "name": "shopify-ai-product-title-cleaner",
+  "version": "1.0.0",
+  "description": "Find shouting, over-long, promo-stuffed and duplicate Shopify product titles, have Claude propose tidier ones from the product facts, review a CSV, and change only the rows you approve.",
+  "main": "src/index.js",
+  "bin": {
+    "sptc": "bin/sptc.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "shopify",
+    "product-title",
+    "claude",
+    "anthropic",
+    "ai",
+    "shopify-admin-api",
+    "seo",
+    "catalog-cleanup"
+  ],
+  "license": "MIT",
+  "author": "Ecom Swift LLC",
+  "homepage": "https://github.com/Ecom-Swift-LLC/shopify-ai-product-title-cleaner",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ecom-Swift-LLC/shopify-ai-product-title-cleaner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ecom-Swift-LLC/shopify-ai-product-title-cleaner/issues"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0"
+  }
+}

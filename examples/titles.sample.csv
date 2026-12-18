@@ -1,0 +1,7 @@
+approve,product_id,current_title,new_title,issues,notes,source_hash
+,gid://shopify/Product/1,ORGANIC COTTON TOTE BAG!!! FREE SHIPPING,Organic Cotton Tote Bag,"all-caps, promo-text, symbols",,hcd3c5b18dfe8cce2
+,gid://shopify/Product/2,Stainless Steel Water Bottle Bottle 750 ml Insulated Water Bottle Bottle,Insulated Stainless Steel Vacuum Water Bottle 750 ml,"too-long, repeated-words",check: words not in the product facts: vacuum,h926945b8fe048d75
+,gid://shopify/Product/3,★ Linen Cushion Cover - 50% OFF SALE ★,Linen Cushion Cover 45 cm,"promo-text, symbols",collection title rule would match differently: Sale,hf16e83b884771398
+,gid://shopify/Product/4,Ceramic  Mug,Ceramic Mug,spacing,"spacing only, no AI used",h6b6938a8a4cb906c
+,gid://shopify/Product/5,Wool Throw,Wool Throw Grey,duplicate,,h9ad7061b80f8ee8b
+,gid://shopify/Product/6,Wool Throw,Wool Throw Oat,duplicate,,hf672d7a188385253
